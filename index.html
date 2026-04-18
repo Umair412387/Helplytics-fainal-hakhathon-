@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpHub AI - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><span>H</span> HelpHub AI</div>
+        <div class="nav-links">
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Explore</a>
+            <a href="#">Messages</a>
+            <button class="create-btn">Create Request</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero-card">
+            <p class="label">EXPLORE / FEED</p>
+            <h1>Browse help requests with filterable community context.</h1>
+            <p class="subtext">Filter by category, urgency, skills, and location to surface the best matches.</p>
+        </section>
+
+        <div class="dashboard-grid">
+            <aside class="filters">
+                <h2>Refine the feed</h2>
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select><option>All categories</option></select>
+                </div>
+                <div class="filter-group">
+                    <label>Urgency</label>
+                    <select><option>All urgency levels</option></select>
+                </div>
+                <div class="filter-group">
+                    <label>Skills</label>
+                    <input type="text" placeholder="React, Figma, Git...">
+                </div>
+            </aside>
+
+            <section class="feed" id="requestFeed">
+                </section>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

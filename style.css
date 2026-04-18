@@ -1,0 +1,93 @@
+:root {
+    --bg-color: #f7f3ed;
+    --card-white: #ffffff;
+    --primary-dark: #1e2928;
+    --accent-green: #00897b;
+    --text-muted: #666;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    margin: 0;
+    color: var(--primary-dark);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 5%;
+    background: var(--bg-color);
+    align-items: center;
+}
+
+.logo { font-weight: bold; display: flex; align-items: center; gap: 10px; }
+.logo span { background: var(--accent-green); color: white; padding: 5px 10px; border-radius: 8px; }
+
+.nav-links a { text-decoration: none; color: var(--text-muted); margin: 0 15px; font-weight: 500; }
+.nav-links a.active { color: var(--primary-dark); }
+
+.create-btn {
+    background: #d4e7e4;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.container { width: 90%; max-width: 1200px; margin: auto; padding-top: 30px; }
+
+.hero-card {
+    background: var(--primary-dark);
+    color: white;
+    padding: 40px;
+    border-radius: 24px;
+    margin-bottom: 40px;
+}
+
+.hero-card h1 { font-size: 2.5rem; margin: 10px 0; max-width: 700px; }
+
+.dashboard-grid { display: grid; grid-template-columns: 300px 1fr; gap: 30px; }
+
+.filters { background: var(--card-white); padding: 30px; border-radius: 20px; height: fit-content; }
+
+.filter-group { margin-top: 20px; }
+.filter-group label { display: block; margin-bottom: 8px; font-weight: 600; color: var(--text-muted); }
+.filter-group select, input { width: 100%; padding: 12px; border: 1px solid #eee; border-radius: 10px; }
+
+.help-card {
+    background: var(--card-white);
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.badge-web { background: #e0f2f1; color: var(--accent-green); }
+.badge-high { background: #ffebee; color: #c62828; }
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    align-items: center;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 15px;
+}
+
+.open-btn {
+    border: 1px solid #ddd;
+    background: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
